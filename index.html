@@ -611,8 +611,8 @@ let rw=0;new ResizeObserver(()=>{if(innerWidth===rw)return;rw=innerWidth;lens();
 
 /* ---------- arranque ---------- */
 let H=null;
-/* Pegá acá el firebaseConfig de tu proyecto. Con null, la app guarda solo en este dispositivo. */
-const FIREBASE=null;
+/* Configuración pública del proyecto. Lo que protege los datos son las reglas de Firestore, no esta clave. */
+const FIREBASE={apiKey:'AIzaSyAvkLx3BQjbPBhf7EurpzpeObVTwlHvnUY',authDomain:'mango-c8bd9.firebaseapp.com',projectId:'mango-c8bd9',storageBucket:'mango-c8bd9.firebasestorage.app',messagingSenderId:'136132718379',appId:'1:136132718379:web:ab4db8296f84f441741f6e'};
 let cuenta=null,fbx=null,corta1=null,previos=[];
 const FBU='https://www.gstatic.com/firebasejs/10.12.5/';
 const enLocal=()=>{corta1?.();corta1=null;cuenta=null;back=localBack;fresh=true;const l=localBack.load();demo=!l.length;demo?ejemplo():S=new Map(l.map(o=>[o.id,o]));show();render(true)};
